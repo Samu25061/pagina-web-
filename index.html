@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Hace que la página sea adaptable a celulares -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Presentación Personal</title>
+
+    <!-- Estilos básicos con buen contraste para accesibilidad -->
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #222222;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header{
+            background-color: #0d47a1;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav{
+            background-color: #1565c0;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a{
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        main{
+            padding: 20px;
+        }
+
+        section{
+            margin-bottom: 30px;
+        }
+
+        article{
+            background-color: #f5f5f5;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        aside{
+            background-color: #eeeeee;
+            padding: 15px;
+            border-left: 5px solid #0d47a1;
+            margin-top: 20px;
+        }
+
+        footer{
+            background-color: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        img{
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        form{
+            margin-top: 20px;
+        }
+
+        label{
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input, textarea{
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+        }
+
+        button{
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #1565c0;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:focus,
+        a:focus,
+        input:focus,
+        textarea:focus{
+            outline: 3px solid orange;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Encabezado principal -->
+    <header>
+        <h1>Mi Página Personal</h1>
+        <p>Bienvenido a mi sitio web de presentación</p>
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav aria-label="Menú principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Sección sobre mí -->
+        <section id="sobre-mi">
+
+            <h2>Sobre mí</h2>
+
+            <article>
+
+                <p>
+                    Hola, mi nombre es Samuel Enrique Ramírez Conde.
+                    Esta página tiene como objetivo presentarme y mostrar
+                    información básica sobre mis intereses y gustos.
+                </p>
+
+                <!-- Imagen con atributo alt para accesibilidad -->
+                <img 
+                    src="https://via.placeholder.com/250"
+                    alt="Imagen de presentación personal">
+
+            </article>
+        </section>
+
+        <!-- Sección de hobbies -->
+        <section id="hobbies">
+
+            <h2>Mis hobbies</h2>
+
+            <article>
+
+                <p>
+                    Algunas actividades que disfruto realizar son:
+                </p>
+
+                <ul>
+                    <li>Programar en Java</li>
+                    <li>Escuchar música</li>
+                    <li>Aprender desarrollo web</li>
+                    <li>Ver películas</li>
+                </ul>
+
+            </article>
+
+        </section>
+
+        <!-- Información adicional -->
+        <aside>
+            <h2>Dato adicional</h2>
+
+            <p>
+                Actualmente estudio Ingeniería de Sistemas
+                y me interesa aprender más sobre desarrollo web y software.
+            </p>
+        </aside>
+
+        <!-- Formulario de contacto -->
+        <section id="contacto">
+
+            <h2>Formulario de contacto</h2>
+
+            <form>
+
+                <!-- Label asociado correctamente -->
+                <label for="nombre">Nombre</label>
+                <input 
+                    type="text"
+                    id="nombre"
+                    name="nombre">
+
+                <label for="correo">Correo electrónico</label>
+                <input 
+                    type="email"
+                    id="correo"
+                    name="correo">
+
+                <label for="mensaje">Mensaje</label>
+                <textarea 
+                    id="mensaje"
+                    name="mensaje">
+                </textarea>
+
+                <!-- Uso de aria-label -->
+                <button type="submit" aria-label="Enviar formulario">
+                    Enviar
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2026 - Página creada por Samuel Enrique Ramírez Conde</p>
+    </footer>
+
+</body>
+</html>
